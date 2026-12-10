@@ -95,14 +95,10 @@ export const article: Article = {
       type: 'paragraph',
       text: 'Mengatur bagaimana class dan objek digabungkan menjadi struktur, yang lebih besar, supaya hubungan antar komponen tetap sederhana, Berikut adalah contoh patternya: Adapter, Decorator, Facade, Composite, Proxy, Bridge, dan Flyweight.',
     },
+    { type: 'ordered-list', start: 3, items: [{ text: 'Behavioral' }] },
     {
-      type: 'ordered-list',
-      start: 3,
-      items: [
-        {
-          text: 'BehavioralMengatur bagaimana objek berkomunikasi dan membagi tanggung jawab satu sama lain. Berikut adalah contoh pattern-nya: Observer, Strategy, Command, Chain of Responsibility, Template Method, Iterator, State, Mediator, Memento, dan Visitor.',
-        },
-      ],
+      type: 'paragraph',
+      text: 'Mengatur bagaimana objek berkomunikasi dan membagi tanggung jawab satu sama lain. Berikut adalah contoh pattern-nya: Observer, Strategy, Command, Chain of Responsibility, Template Method, Iterator, State, Mediator, Memento, dan Visitor.',
     },
     { type: 'heading', text: 'Contoh Penerapan' },
     {
