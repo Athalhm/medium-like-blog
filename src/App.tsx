@@ -1,10 +1,12 @@
-import { Button } from '@/components/ui/button'
+import { Article } from '@/components/blog/Article'
+import { SiteHeader } from '@/components/blog/SiteHeader'
+import { article } from '@/content/design-patterns'
 
 function App() {
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center gap-4">
-      <h1 className="text-2xl font-semibold">Design Pattern Blog</h1>
-      <Button>Click me</Button>
+    <div className="min-h-svh bg-white">
+      <SiteHeader author={article.author} avatar={article.avatar} />
+      <Article article={article} />
     </div>
   )
 }
